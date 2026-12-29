@@ -79,3 +79,23 @@ Three files in this upper tier connect directly to the final challenge theorems.
 ## How Layer 4 uses Layer 3
 
 Layer 3 produces the global Langlands group covers, the Ramanujan bounds, the `FormsAsCovers` realization, and the `AbcAndZeta` foundations. Layer 4 imports these subpackages into `AutomorphicForms/GeneralLinear/`, `AutomorphicForms/UnramifiedPlaces/`, and `AutomorphicForms/EigenvalueOneQuarter/`. Continue to [Layer 4: Automorphic Forms, Functoriality, and the Artin Conjecture](layer-4-automorphic-functoriality-artin.md).
+
+## Deep-dive pages for Layer 3
+
+Fifteen focused pages in `docs/layer-3/` unpack every subpackage of `GaussianModel/` with exact Lean definitions, proof pipelines, and downstream consumers:
+
+- [GaussianModel Foundations: Linear Algebra, Flows, and Tensor Axioms](layer-3/foundations-linear-flows-axioms.md)
+- [GaussianModel Foundations: Unconditional World Construction](layer-3/foundations-world-construction.md)
+- [GaussianModel Foundations: Codes, Weil Positivity, and the Riemann Hypothesis](layer-3/foundations-codes-weil-rh.md)
+- [GaussianModel: AbcAndZeta](layer-3/abc-and-zeta.md)
+- [GaussianModel: LanglandsGroup and QuaternionForms](layer-3/langlands-group-quaternion-forms.md)
+- [GaussianModel: FiniteCovers and Signature](layer-3/finite-covers-signature.md)
+- [GaussianModel: FormsAsCovers](layer-3/forms-as-covers.md)
+- [GaussianModel: RankTwo](layer-3/rank-two.md)
+- [GaussianModel: AllRanks](layer-3/all-ranks.md)
+- [GaussianModel: Ramanujan and MaassForms](layer-3/ramanujan-maass-forms.md)
+- [GaussianModel: SteinbergRankThree and SteinbergForms](layer-3/steinberg-forms.md)
+- [GaussianModel: TensorProducts and Corollaries](layer-3/tensor-products-corollaries.md)
+- [GaussianModel: Cohomology and Varieties](layer-3/cohomology-varieties.md)
+- [GaussianModel: Arakelov and RationalPoints](layer-3/arakelov-rational-points.md)
+- [GaussianModel: ArthurParameters](layer-3/arthur-parameters.md)

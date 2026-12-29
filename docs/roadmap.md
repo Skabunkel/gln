@@ -17,12 +17,12 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | Overview | Core docs (`docs/`) | 0 | 10 overview pages | 10 / 10 |
 | Layer 1 | `ForMathlib`, `AlgebraicGeometry`, `PadicHodgeTheory` | 58 | 11 | 11 / 11 |
 | Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 15 / 15 |
-| Layer 3 | `GaussianModel` | 19 | 15 | 0 / 15 |
+| Layer 3 | `GaussianModel` | 19 | 15 | 15 / 15 |
 | Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 0 / 10 |
 | Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 0 / 6 |
 | Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
 | Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 36 / 83 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 51 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -73,25 +73,25 @@ Layer 2 covers 29 subdirectories across `AbcConjecture` (4), `AbelianVarieties` 
 - [x] [ZilberPink: Effective and Uniform Siegel Zilber-Pink](layer-2/zilber-pink-siegel-effective.md): `SiegelEffective` (149 files, 22,831 lines) proving `effective` and `effectiveU`.
 - [x] [ZilberPink: General Shimura Varieties and Universal Families](layer-2/zilber-pink-shimura-universal.md): `Shimura` (35), `ShimuraEffective` (14), `UniversalFamily` (14), and `UniversalFamilyEffective` (2).
 
-## Layer 3 deep dives (0 / 15)
+## Layer 3 deep dives (15 / 15)
 
 Layer 3 covers all 19 subdirectories plus `Signature.lean` in `GaussianModel/` (26,908 files, 3,434,429 lines).
 
-- [ ] `GaussianModel/Foundations` linear algebra, flows, and tensor axioms (`LinearAlgebra`, `Flow`, `Defs`, `Limit`, `Categories`).
-- [ ] `GaussianModel/Foundations` unconditional `World` build (`PlanarCrossing`, `CostComplexityMeasures`, `Cube`, `ChargedBits`, `GatesAndCharges`).
-- [ ] `GaussianModel/Foundations` codes, Weil positivity, and RH (`Theta`, `RiemannRoch`, `Orbits`, `Assembly/RiemannHypothesis`, `Integers`, `Crossings`).
-- [ ] `GaussianModel/AbcAndZeta` (341 files, 62,854 lines): Self-contained adelic model, number-field GRH, effective slope-2 `abc`, and Serre uniformity.
-- [ ] `GaussianModel/LanglandsGroup` (192) and `QuaternionForms` (874): Equipped `World` carrying the global Langlands group and local Weil groups.
-- [ ] `GaussianModel/FiniteCovers` (990) and `Signature.lean` (1): Lie covers of `Θ`, zero diffusion, Artin realizations, and Weil trace maps.
-- [ ] `GaussianModel/FormsAsCovers` (5,970 files, 802,859 lines): Realizing `GL_n` eigenforms as irreducible unitary cover representations.
-- [ ] `GaussianModel/RankTwo` (3,303 files, 372,360 lines): `GL_2` RH, Ramanujan bounds, symmetric powers, and Clozel conjugation.
-- [ ] `GaussianModel/AllRanks` (1,204 files, 169,571 lines): `GL_n` RH, Godement-Jacquet critical-line zeros, and shtuka existence.
-- [ ] `GaussianModel/Ramanujan` (1,142) and `MaassForms` (843): Adelic `GL_n` Ramanujan bound and classical `Γ₀(N)` Maass forms.
-- [ ] `GaussianModel/SteinbergRankThree` (3,443) and `SteinbergForms` (3,274): Division-algebra Steinberg forms, twisted RH, and virtual covers.
-- [ ] `GaussianModel/TensorProducts` (284) and `Corollaries` (25): Rankin-Selberg RH, symmetric-power RH, Sato-Tate, and weak functoriality.
-- [ ] `GaussianModel/Cohomology` (439) and `Varieties` (576): Normed-ring motives, Weil conjectures, and Hasse-Weil L-functions.
-- [ ] `GaussianModel/Arakelov` (363) and `RationalPoints` (759): Hermitian models, Deninger cohomology, and `PointsAreZeros`.
-- [ ] `GaussianModel/ArthurParameters` (724 files, 103,348 lines): Split Chevalley groups, Arthur `sl_2`-form, and `GenericIwahoriTemperedness`.
+- [x] [GaussianModel Foundations: Linear Algebra, Flows, and Tensor Axioms](layer-3/foundations-linear-flows-axioms.md): `LinearAlgebra`, `Flow`, `Defs`, `Limit`, `Ultralimits`, and `Categories`.
+- [x] [GaussianModel Foundations: Unconditional World Construction](layer-3/foundations-world-construction.md): `PlanarCrossing`, `CostComplexityMeasures`, `Cube`, `ChargedBits`, and `GatesAndCharges`.
+- [x] [GaussianModel Foundations: Codes, Weil Positivity, and the Riemann Hypothesis](layer-3/foundations-codes-weil-rh.md): `Theta`, `RiemannRoch`, `Orbits`, `Assembly/RiemannHypothesis`, `Integers`, and `Zeros`.
+- [x] [GaussianModel: AbcAndZeta](layer-3/abc-and-zeta.md): 341 files (62,854 lines) proving number-field GRH, effective slope-2 `abc`, and Serre uniformity.
+- [x] [GaussianModel: LanglandsGroup and QuaternionForms](layer-3/langlands-group-quaternion-forms.md): `LanglandsGroup` (192) and `QuaternionForms` (874).
+- [x] [GaussianModel: FiniteCovers and Signature](layer-3/finite-covers-signature.md): `FiniteCovers` (990) and `Signature.lean` (1).
+- [x] [GaussianModel: FormsAsCovers](layer-3/forms-as-covers.md): 5,970 files (802,859 lines) realizing `GL_n` eigenforms as cover representations.
+- [x] [GaussianModel: RankTwo](layer-3/rank-two.md): 3,303 files (372,360 lines) proving `GL_2` RH, Ramanujan, symmetric powers, and Clozel conjugation.
+- [x] [GaussianModel: AllRanks](layer-3/all-ranks.md): 1,204 files (169,571 lines) proving `GL_n` RH, Godement-Jacquet critical-line zeros, and shtuka existence.
+- [x] [GaussianModel: Ramanujan and MaassForms](layer-3/ramanujan-maass-forms.md): `Ramanujan` (1,142) and `MaassForms` (843).
+- [x] [GaussianModel: SteinbergRankThree and SteinbergForms](layer-3/steinberg-forms.md): `SteinbergRankThree` (3,443) and `SteinbergForms` (3,274).
+- [x] [GaussianModel: TensorProducts and Corollaries](layer-3/tensor-products-corollaries.md): `TensorProducts` (284) and `Corollaries` (25).
+- [x] [GaussianModel: Cohomology and Varieties](layer-3/cohomology-varieties.md): `Cohomology` (439) and `Varieties` (576).
+- [x] [GaussianModel: Arakelov and RationalPoints](layer-3/arakelov-rational-points.md): `Arakelov` (363) and `RationalPoints` (759).
+- [x] [GaussianModel: ArthurParameters](layer-3/arthur-parameters.md): 724 files (103,348 lines) proving Arthur `sl_2`-form and `GenericIwahoriTemperedness`.
 
 ## Layer 4 deep dives (0 / 10)
 
