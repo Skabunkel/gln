@@ -63,3 +63,14 @@ Two additional theorems in `Reciprocity/AllWeights/` resolve core conjectures in
 ## How Layer 6 uses Layer 5
 
 Layer 5 proves reciprocity, `p`-adic Hodge comparisons, weight-monodromy, and the Fontaine-Mazur classification of weights 0 and 1 via abelian varieties. Layer 6 imports `Motives/AbelianVarieties/` and `GaussianModel/` into `AnabelianGeometry/` and `PCurvature/` to prove the section conjecture, pro-`p` anabelian reciprocity laws, and the Grothendieck-Katz `p`-curvature conjecture. Continue to [Layer 6: p-Curvature and Anabelian Geometry](layer-6-p-curvature-and-anabelian-geometry.md).
+
+## Deep-dive pages for Layer 5
+
+Six deep-dive pages under `docs/layer-5/` document every subpackage in Layer 5:
+
+- [Reciprocity: LocalLanglands](layer-5/reciprocity-local-langlands.md)
+- [Reciprocity: RegularWeight](layer-5/reciprocity-regular-weight.md)
+- [Reciprocity: FontaineMazur](layer-5/reciprocity-fontaine-mazur.md)
+- [Reciprocity: AllWeights](layer-5/reciprocity-all-weights.md)
+- [Motives: WeilConjectures, SquareRootCancellation, Weights, and Shtukas](layer-5/motives-weil-weights-shtukas.md)
+- [Motives: AbelianVarieties](layer-5/motives-abelian-varieties.md)

@@ -19,10 +19,10 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 15 / 15 |
 | Layer 3 | `GaussianModel` | 19 | 15 | 15 / 15 |
 | Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 10 / 10 |
-| Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 0 / 6 |
+| Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 6 / 6 |
 | Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
 | Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 61 / 83 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 67 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -108,16 +108,16 @@ Layer 4 covers 15 subdirectories across `AutomorphicForms` (3), `Functoriality` 
 - [x] [ArtinConjecture: SolubleLayers](layer-4/artin-soluble-layers.md): Prime-degree cyclic base-change ascent and temperedness descent (4,150 files, 554,262 lines).
 - [x] [ArtinConjecture: AllFields and AllFieldsProofs](layer-4/artin-all-fields.md): Katz measures, sheet congruences, and unconditional strong Artin over every field (8,649 files, 1,091,556 lines).
 
-## Layer 5 deep dives (0 / 6)
+## Layer 5 deep dives (6 / 6)
 
 Layer 5 covers 9 subdirectories across `Reciprocity` (4) and `Motives` (5).
 
-- [ ] `Reciprocity/LocalLanglands` (117 files, 10,112 lines): Global Langlands group `Datum` interface and local-global compatibility.
-- [ ] `Reciprocity/RegularWeight` (2,210 files, 1,309,965 lines): Regular-weight reciprocity for `.dR` and `.pst` representations.
-- [ ] `Reciprocity/FontaineMazur` (2,177 files, 308,583 lines): `DeRham`, automorphy of pure representations, and descent to every field.
-- [ ] `Reciprocity/AllWeights` (512 files, 46,579 lines): Unconditional transfers, `AutomorphicToGalois`, `WeightMonodromy`, and `DeRhamComparison`.
-- [ ] `Motives/WeilConjectures` (37), `SquareRootCancellation` (1), `Weights` (1), and `Shtukas` (9): Weil conjectures, trace cancellation, and rank-2 shtuka statements.
-- [ ] `Motives/AbelianVarieties` (1,187 files, 169,358 lines): `AbelianMotives.shtukas`, `abelian_main_theorem_ell_two`, and weights 0 and 1 classification.
+- [x] [Reciprocity: LocalLanglands](layer-5/reciprocity-local-langlands.md): Global Langlands group `Datum` interface and local-global compatibility (117 files, 10,112 lines).
+- [x] [Reciprocity: RegularWeight](layer-5/reciprocity-regular-weight.md): Regular-weight reciprocity for `.dR` and `.pst` representations (2,210 files, 1,309,965 lines).
+- [x] [Reciprocity: FontaineMazur](layer-5/reciprocity-fontaine-mazur.md): `DeRham`, automorphy of pure representations, and descent to every field (2,177 files, 308,583 lines).
+- [x] [Reciprocity: AllWeights](layer-5/reciprocity-all-weights.md): Unconditional transfers, `AutomorphicToGalois`, `WeightMonodromy`, and `DeRhamComparison` (512 files, 46,579 lines).
+- [x] [Motives: WeilConjectures, SquareRootCancellation, Weights, and Shtukas](layer-5/motives-weil-weights-shtukas.md): Weil conjectures, trace cancellation, and rank-2 shtuka statements (48 files, 6,513 lines).
+- [x] [Motives: AbelianVarieties](layer-5/motives-abelian-varieties.md): `AbelianMotives.shtukas`, `abelian_main_theorem_ell_two`, and weights 0 and 1 classification (1,187 files, 169,358 lines).
 
 ## Layer 6 deep dives (0 / 13)
 
