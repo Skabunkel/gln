@@ -42,11 +42,12 @@ In addition, many statements in `Results.Main` are compound conjunctions of cust
 
 ## How to read these documents
 
-These ten pages split the codebase into three depth levels so you can stop at the level that you need. Start here for the map, read the layer pages for the mathematical architecture, and use the reference pages for theorem lists and terminology.
+These eleven pages split the codebase into three depth levels so you can stop at the level that you need. Start here for the map, read the layer pages for the mathematical architecture, and use the reference pages for theorem lists, progress, and terminology.
 
-The documentation set contains ten standalone pages:
+The documentation set contains eleven standalone pages:
 
 - [Start Here](index.md) gives the plain overview and a map of the seven layers.
+- [Documentation Roadmap and Task List](roadmap.md) tracks all 171 subdirectories and remaining deep-dive tasks.
 - [Layer 1: Foundations, Geometry, and p-adic Hodge Theory](layer-1-foundations-geometry-padic-hodge.md) covers `ForMathlib`, `AlgebraicGeometry`, and `PadicHodgeTheory`.
 - [Layer 2: Diophantine Geometry, Abelian Varieties, and Zilber-Pink](layer-2-diophantine-abc-abelian-zilber-pink.md) covers `AbcConjecture`, `AbelianVarieties`, and `ZilberPink`.
 - [Layer 3: The Gaussian Model](layer-3-gaussian-model.md) covers `GaussianModel` and how `World L` is built from scratch.

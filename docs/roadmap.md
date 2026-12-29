@@ -1,0 +1,146 @@
+# Documentation Roadmap and Task List
+
+This page tracks documentation progress across `gln`. The repository holds 15 top-level packages and 171 subdirectories, with 129,496 Lean files outside `Challenge.lean`. We track the completed overview pages and every remaining sub-area in one checklist.
+
+Navigation links to nearby pages:
+
+- [Start Here](index.md)
+- [Theorems, Audit, and Build Steps](theorems-and-verification.md)
+- [Glossary](glossary.md)
+
+## Scope at a glance
+
+The 171 subdirectories vary from 1-file statement modules to 16,885-file engines. Grouping small companion folders yields 73 deep-dive documentation tasks on top of the 10 completed overview pages.
+
+| Layer | Packages | Subdirectories | Deep-dive tasks | Completed |
+| :--- | :--- | ---: | ---: | ---: |
+| Overview | Core docs (`docs/`) | 0 | 10 overview pages | 10 / 10 |
+| Layer 1 | `ForMathlib`, `AlgebraicGeometry`, `PadicHodgeTheory` | 58 | 11 | 0 / 11 |
+| Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 0 / 15 |
+| Layer 3 | `GaussianModel` | 19 | 15 | 0 / 15 |
+| Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 0 / 10 |
+| Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 0 / 6 |
+| Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
+| Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 10 / 83 |
+
+## Completed overview pages (10 / 10)
+
+- [x] [Start Here](index.md): Repository overview, 7-layer map, and audit summary.
+- [x] [Layer 1: Foundations, Geometry, and p-adic Hodge Theory](layer-1-foundations-geometry-padic-hodge.md): `ForMathlib`, `AlgebraicGeometry`, and `PadicHodgeTheory`.
+- [x] [Layer 2: Diophantine Geometry, Abelian Varieties, and Zilber-Pink](layer-2-diophantine-abc-abelian-zilber-pink.md): `AbcConjecture`, `AbelianVarieties`, and `ZilberPink`.
+- [x] [Layer 3: The Gaussian Model](layer-3-gaussian-model.md): `GaussianModel` core pipeline and higher subpackages.
+- [x] [Layer 4: Automorphic Forms, Functoriality, and the Artin Conjecture](layer-4-automorphic-functoriality-artin.md): `AutomorphicForms`, `Functoriality`, and `ArtinConjecture`.
+- [x] [Layer 5: Reciprocity, Fontaine-Mazur, and Motives](layer-5-reciprocity-and-motives.md): `Reciprocity` and `Motives`.
+- [x] [Layer 6: p-Curvature and Anabelian Geometry](layer-6-p-curvature-and-anabelian-geometry.md): `PCurvature` and `AnabelianGeometry`.
+- [x] [Layer 7: Capstone Results and Comparator Challenge](layer-7-results-and-challenge.md): `Results`, `Challenge.lean`, and `comparator.json`.
+- [x] [Theorems, Audit, and Build Steps](theorems-and-verification.md): All 29 `Results.*` theorems, static audit, and build steps.
+- [x] [Glossary](glossary.md): Plain-English terms across all seven layers.
+
+## Layer 1 deep dives (0 / 11)
+
+Layer 1 covers 58 subdirectories across `ForMathlib` (52 subdirs + 11 root files), `AlgebraicGeometry` (4 subdirs), and `PadicHodgeTheory` (2 subdirs).
+
+- [ ] `ForMathlib` lattice, cone, and tensor foundations: `ValuedLattice` (14), `CatZeroCone` (10), `AsymptoticSpectrum` (5), `Convex` (2), `Lattices` (1), `Hermitian` (1).
+- [ ] `ForMathlib` Witt jets, circuits, and combinatorics: `WittJet` (12), `WittVector` (2), `Circuit` (12), `Combinatorics` (15), `Elimination` (31), `Computability` (3), `Entropy` (4), `Growth` (4).
+- [ ] `ForMathlib` L-functions, heights, and number theory: `NumberTheory` (194), `NumberField` (37), `Modular` (26), `LFunction` (17), `Height` (8), `Valuation` (33), and five smaller arithmetic folders.
+- [ ] `ForMathlib` algebra, analysis, and auxiliary tools: remaining 25 subdirectories (`Analysis`, `LinearAlgebra`, `Algebra`, `Polynomial`, `Lie`, `CommutativeAlgebra`, `Complex`, `Field`, `Probability`, `Operators`, `Compatibility`, `Compatibility02`, and smaller utility folders) plus 11 root files.
+- [ ] `AlgebraicGeometry/BlowUps` (9 files) and `AlgebraicGeometry/Flattening` (58 files): Blow-ups, Raynaud-Gruson flattening, Chow's lemma, and Nagata compactification.
+- [ ] `AlgebraicGeometry/Resolution` (498 files, 150,140 lines): Hironaka resolution of singularities in characteristic zero via Kollár principalization.
+- [ ] `AlgebraicGeometry/CurvesAndAbelianSchemes` schemes and curves: `Schemes` (711), `Curves` (180), `EllipticCurves` (127), and `ModuliSpaces` (27).
+- [ ] `AlgebraicGeometry/CurvesAndAbelianSchemes` abelian schemes and Néron models: `AbelianVarieties` (405), `Definitions` (348), and `Proofs` (169).
+- [ ] `PadicHodgeTheory/PeriodRings` (52 files, 15,312 lines): `Ainf`, `BdR`, `Bcris`, `Bst`, tilting, Dieudonné-Manin, Ax-Sen-Tate, and `p`-adic monodromy.
+- [ ] `PadicHodgeTheory/DeRham` local theory: `LocalIdentity`, `LocalToGlobal`, `RobbaRings`, `SenTheory`, `TateSen`, `Tilt`, `Cyclotomic`.
+- [ ] `PadicHodgeTheory/DeRham` global comparison (108 files total in `DeRham`): `GlobalDeRham.arithmeticRepresentationsAreDeRham`.
+
+## Layer 2 deep dives (0 / 15)
+
+Layer 2 covers 29 subdirectories across `AbcConjecture` (4), `AbelianVarieties` (9), and `ZilberPink` (16).
+
+- [ ] `AbcConjecture/Foundations` and `Preliminaries` (2,101 files, 269,555 lines): `DiagonalArgument`, `HadamardValuedLattices`, `JetTheory`, `WittJets`, `HarderNarasimhan`, `Tiling`, `Spectral`.
+- [ ] `AbcConjecture/NumberFields` (3,080 files, 419,246 lines): `AbcNumberFields.uniform`, `uniformTower`, `abcQTower`, `ThetaHeights`, `Torelli`, and Vojta inequalities.
+- [ ] `AbcConjecture/SerreUniformity` (2 files, 203 lines): `StrongUniformity` and `SerreUniformityQuestion.statement`.
+- [ ] `AbelianVarieties/EffectiveTheta` (92), `ThetaFunctions` (240), `ThetaHeight` (9), and `ThetaSpan` (8): Effective theta heights, equations, and reduction.
+- [ ] `AbelianVarieties/EllipticCurves` (27 files, 5,255 lines): Vélu isogenies, Tate's algorithm, Kodaira types, Tamagawa numbers, and conductors.
+- [ ] `AbelianVarieties/IsogenyEstimate` (197 files, 48,704 lines): Explicit Masser-Wüstholz isogeny bounds and cyclic-subgroup bounds from `abc`.
+- [ ] `AbelianVarieties/MumfordTate` (637 files, 124,080 lines): `TateForms` and `ThetaModels` for complex tori and abelian varieties.
+- [ ] `AbelianVarieties/PadicPeriodBound` (1,132 files, 152,683 lines): `HeightLimitLattices`, `SiegelFamilies`, `JetModuleSystems`, and `TranscendenceDegreeOne`.
+- [ ] `AbelianVarieties/UniformBounds` (128 files, 11,393 lines): Coleman conjecture, Mumford-Tate, uniform Galois images, and relative André-Pink-Zannier.
+- [ ] `ZilberPink/Khovanskii` (15) and `ZilberPink/Tori`, `EllipticPowers`, `ModularTori`, `AbelianType` (16): Pfaffian bounds, Habegger-Pila counting, and tori.
+- [ ] `ZilberPink/Modular` (63) and `ModularEffective` (36): Ax-Schanuel for `j`, André-Oort, and effective modular bounds.
+- [ ] `ZilberPink/ModularCurves` (128) and `ModularCurvesEffective` (38): Qualitative and effective Zilber-Pink for modular curves.
+- [ ] `ZilberPink/Siegel` (378) and `MumfordTateComplexity` (51): Qualitative Zilber-Pink in `A_g` and Mumford-Tate complexity.
+- [ ] `ZilberPink/SiegelEffective` (149 files, 22,831 lines): Effective power-tower Zilber-Pink bounds in `A_g`.
+- [ ] `ZilberPink/Shimura` (35), `ShimuraEffective` (14), `UniversalFamily` (14), and `UniversalFamilyEffective` (2): General and mixed Shimura varieties.
+
+## Layer 3 deep dives (0 / 15)
+
+Layer 3 covers all 19 subdirectories plus `Signature.lean` in `GaussianModel/` (26,908 files, 3,434,429 lines).
+
+- [ ] `GaussianModel/Foundations` linear algebra, flows, and tensor axioms (`LinearAlgebra`, `Flow`, `Defs`, `Limit`, `Categories`).
+- [ ] `GaussianModel/Foundations` unconditional `World` build (`PlanarCrossing`, `CostComplexityMeasures`, `Cube`, `ChargedBits`, `GatesAndCharges`).
+- [ ] `GaussianModel/Foundations` codes, Weil positivity, and RH (`Theta`, `RiemannRoch`, `Orbits`, `Assembly/RiemannHypothesis`, `Integers`, `Crossings`).
+- [ ] `GaussianModel/AbcAndZeta` (341 files, 62,854 lines): Self-contained adelic model, number-field GRH, effective slope-2 `abc`, and Serre uniformity.
+- [ ] `GaussianModel/LanglandsGroup` (192) and `QuaternionForms` (874): Equipped `World` carrying the global Langlands group and local Weil groups.
+- [ ] `GaussianModel/FiniteCovers` (990) and `Signature.lean` (1): Lie covers of `Θ`, zero diffusion, Artin realizations, and Weil trace maps.
+- [ ] `GaussianModel/FormsAsCovers` (5,970 files, 802,859 lines): Realizing `GL_n` eigenforms as irreducible unitary cover representations.
+- [ ] `GaussianModel/RankTwo` (3,303 files, 372,360 lines): `GL_2` RH, Ramanujan bounds, symmetric powers, and Clozel conjugation.
+- [ ] `GaussianModel/AllRanks` (1,204 files, 169,571 lines): `GL_n` RH, Godement-Jacquet critical-line zeros, and shtuka existence.
+- [ ] `GaussianModel/Ramanujan` (1,142) and `MaassForms` (843): Adelic `GL_n` Ramanujan bound and classical `Γ₀(N)` Maass forms.
+- [ ] `GaussianModel/SteinbergRankThree` (3,443) and `SteinbergForms` (3,274): Division-algebra Steinberg forms, twisted RH, and virtual covers.
+- [ ] `GaussianModel/TensorProducts` (284) and `Corollaries` (25): Rankin-Selberg RH, symmetric-power RH, Sato-Tate, and weak functoriality.
+- [ ] `GaussianModel/Cohomology` (439) and `Varieties` (576): Normed-ring motives, Weil conjectures, and Hasse-Weil L-functions.
+- [ ] `GaussianModel/Arakelov` (363) and `RationalPoints` (759): Hermitian models, Deninger cohomology, and `PointsAreZeros`.
+- [ ] `GaussianModel/ArthurParameters` (724 files, 103,348 lines): Split Chevalley groups, Arthur `sl_2`-form, and `GenericIwahoriTemperedness`.
+
+## Layer 4 deep dives (0 / 10)
+
+Layer 4 covers 15 subdirectories across `AutomorphicForms` (3), `Functoriality` (8), and `ArtinConjecture` (4).
+
+- [ ] `AutomorphicForms/GeneralLinear` core theory (7,533 files, 621,269 lines): `EveryPlace`, `Assembly`, `NumberFields`, and `AllFields`.
+- [ ] `AutomorphicForms/GeneralLinear` four equivalence bridges: `BridgeRamanujan`, `BridgeTransfers`, `BridgeGalois`, and `BridgeLanglandsGroup`.
+- [ ] `AutomorphicForms/UnramifiedPlaces` (236 files, 35,875 lines): Temperedness off level, Kuznetsov rigidity, and potential automorphy.
+- [ ] `AutomorphicForms/EigenvalueOneQuarter` (70 files, 9,609 lines): `Quarter.EigenvaluesAreAlgebraic` and invariant-height product models.
+- [ ] `Functoriality/SmallRank` (5,389 files, 2,382,538 lines): Totally real and CM functoriality, `GL_2` bounds, and supercuspidal local Langlands.
+- [ ] `Functoriality/Icosahedral` (32), `TensorProducts` (126), and `AdmissibleClasses` (64): `A₅` strong Artin, tensor rigidity, and cyclic base change.
+- [ ] `Functoriality/Statements` (681), `ClassesOfFields` (7), `AllFields` (14), and `Bridges` (5): Full `TransfersOverAllFields.End` assembly.
+- [ ] `ArtinConjecture/GaloisFields` (11,867 files, 1,148,628 lines): `ArtinAll`, `DedekindAll`, and Galois-field strong Artin reductions.
+- [ ] `ArtinConjecture/SolubleLayers` (4,150 files, 554,262 lines): Prime-degree cyclic base-change ascent and temperedness descent.
+- [ ] `ArtinConjecture/AllFields` (4,579) and `AllFieldsProofs` (4,070): Katz measures, sheet congruences, and unconditional strong Artin over every field.
+
+## Layer 5 deep dives (0 / 6)
+
+Layer 5 covers 9 subdirectories across `Reciprocity` (4) and `Motives` (5).
+
+- [ ] `Reciprocity/LocalLanglands` (117 files, 10,112 lines): Global Langlands group `Datum` interface and local-global compatibility.
+- [ ] `Reciprocity/RegularWeight` (2,210 files, 1,309,965 lines): Regular-weight reciprocity for `.dR` and `.pst` representations.
+- [ ] `Reciprocity/FontaineMazur` (2,177 files, 308,583 lines): `DeRham`, automorphy of pure representations, and descent to every field.
+- [ ] `Reciprocity/AllWeights` (512 files, 46,579 lines): Unconditional transfers, `AutomorphicToGalois`, `WeightMonodromy`, and `DeRhamComparison`.
+- [ ] `Motives/WeilConjectures` (37), `SquareRootCancellation` (1), `Weights` (1), and `Shtukas` (9): Weil conjectures, trace cancellation, and rank-2 shtuka statements.
+- [ ] `Motives/AbelianVarieties` (1,187 files, 169,358 lines): `AbelianMotives.shtukas`, `abelian_main_theorem_ell_two`, and weights 0 and 1 classification.
+
+## Layer 6 deep dives (0 / 13)
+
+Layer 6 covers 38 subdirectories across `PCurvature` (24 subdirs + 4 root files) and `AnabelianGeometry` (14 subdirs).
+
+- [ ] `PCurvature` statements and scheme-theoretic forms: `Statement`, `Defs.lean`, `EquivalentForms`, `GrothendieckKatz`, `DifferentialEquations`, `TameSystems`, `RiemannHilbert`, `KatzTheorems`.
+- [ ] `PCurvature` Gaussian hull, monodromy, and Frobenius engine: `Hull` (144), `Units` (69), `ZeroEstimate` (67), `Frobenius` (63), `ConjugateConnections` (46), `Monodromy` (38), `TraceFormula` (33), and nine helper folders.
+- [ ] `AnabelianGeometry/Foundations` (16,885 files, 1,332,102 lines): Function-field Langlands, function-field reconstruction, and local curve models.
+- [ ] `AnabelianGeometry/RiemannExistence` (88), `TameKummerData` (32), `HilbertianFields` (122), and `PadicSection` (233): Core algebraic and `p`-adic pillars.
+- [ ] `AnabelianGeometry/GrothendieckTeichmuller` (669 files, 66,413 lines): Profinite markings and `Gal(ℚ̄/ℚ) ≃ GT_hat`.
+- [ ] `AnabelianGeometry/AbsoluteGrothendieckConjecture` (11,189 files, 1,194,453 lines): Local surface-group, nodal, and complete-curve theorems.
+- [ ] `AnabelianGeometry/ProPGrothendieckConjecture` (7,438 files, 779,320 lines): Mochizuki's pro-`p` Hom conjecture over sub-`p`-adic fields.
+- [ ] `AnabelianGeometry/AtEveryPrime` (3,274 files, 363,237 lines): Prime-uniform anabelian extensions.
+- [ ] `AnabelianGeometry/SectionConjecture` (145 files, 20,878 lines): Proper, open, and birational section conjectures.
+- [ ] `AnabelianGeometry/ReciprocityLaw` (568 files, 73,555 lines): Five-way curve equivalence, entireness criterion, `K₁` L-objects, and local law.
+- [ ] `AnabelianGeometry/ProPReciprocityLaw` (952 files, 116,248 lines): Pro-`p` reciprocity with cusps and at every prime including `p = 2`.
+- [ ] `AnabelianGeometry/TeichmullerForms` (739 files, 123,211 lines): Spectral decomposition, hyperbolic curve L-group, and Ihara isomorphism.
+- [ ] `AnabelianGeometry/CoveringTowers` (513 files, 72,780 lines): Metabelian lifting, form towers, and exact asymmetric curve matching.
+
+## Layer 7 deep dives (0 / 3)
+
+Layer 7 covers 3 subdirectories plus 4 root files in `Results/`, alongside `Challenge.lean` and `comparator.json`.
+
+- [ ] `Results/Clauses` (966 files, 113,005 lines) and `Results/Fronts` (2 files): Clause definitions (`Statement`, `Shtuka`, `Lefschetz`) and dictionary comparisons.
+- [ ] `Results/AllFields` (770 files, 81,058 lines): Uniform number-field extensions across all 53 subtopics (`AbelianVarieties`, `Lifts`, `SatoTate`, `SplitGroups`, and others).
+- [ ] `Challenge.lean` definition audit (37,779 lines) and `comparator.json` (3,858 entries): Line-by-line review of custom predicates against standard mathematical statements.

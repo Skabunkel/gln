@@ -18,7 +18,7 @@ Second, `AlgebraicGeometry/` builds core scheme theory on top of `ForMathlib/`. 
 
 ## ForMathlib: general library extensions
 
-`ForMathlib/` contains 767 Lean files across 56 subdirectories and 8 root files. Those files hold 104,878 lines of code and have zero internal imports from any other directory in `gln`.
+`ForMathlib/` contains 767 Lean files across 52 subdirectories and 11 root files. Those files hold 104,878 lines of code and have zero internal imports from any other directory in `gln`.
 
 | Subdirectory | File count | Key Lean definitions and theorems |
 | :--- | ---: | :--- |
