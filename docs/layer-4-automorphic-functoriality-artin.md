@@ -79,3 +79,18 @@ Second, `AllFields/` and `AllFieldsProofs/` remove the soluble-layer restriction
 ## How Layer 5 uses Layer 4
 
 Layer 4 supplies unconditional transfers (`AdelicTransferComparison.Transfers`), strong Artin over every number field (`ArtinAllFields.EF.Head`), and the `BridgeGalois` and `BridgeLanglandsGroup` equivalences. Layer 5 imports those results into `Reciprocity/` to attach Galois representations to automorphic forms in all weights. It then proves Fontaine-Mazur, automorphy, and the Riemann hypothesis for motives. Continue to [Layer 5: Reciprocity, Fontaine-Mazur, and Motives](layer-5-reciprocity-and-motives.md).
+
+## Deep-dive pages for Layer 4
+
+Ten deep-dive pages under `docs/layer-4/` document every subpackage in Layer 4:
+
+- [AutomorphicForms: GeneralLinear Core Theory](layer-4/automorphic-general-linear-core.md)
+- [AutomorphicForms: GeneralLinear Four Equivalence Bridges](layer-4/automorphic-general-linear-bridges.md)
+- [AutomorphicForms: UnramifiedPlaces](layer-4/automorphic-unramified-places.md)
+- [AutomorphicForms: EigenvalueOneQuarter](layer-4/automorphic-eigenvalue-one-quarter.md)
+- [Functoriality: SmallRank](layer-4/functoriality-small-rank.md)
+- [Functoriality: Icosahedral, TensorProducts, and AdmissibleClasses](layer-4/functoriality-icosahedral-tensors.md)
+- [Functoriality: Statements, ClassesOfFields, AllFields, and Bridges](layer-4/functoriality-all-fields.md)
+- [ArtinConjecture: GaloisFields](layer-4/artin-galois-fields.md)
+- [ArtinConjecture: SolubleLayers](layer-4/artin-soluble-layers.md)
+- [ArtinConjecture: AllFields and AllFieldsProofs](layer-4/artin-all-fields.md)

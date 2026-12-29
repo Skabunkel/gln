@@ -18,11 +18,11 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | Layer 1 | `ForMathlib`, `AlgebraicGeometry`, `PadicHodgeTheory` | 58 | 11 | 11 / 11 |
 | Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 15 / 15 |
 | Layer 3 | `GaussianModel` | 19 | 15 | 15 / 15 |
-| Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 0 / 10 |
+| Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 10 / 10 |
 | Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 0 / 6 |
 | Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
 | Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 51 / 83 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 61 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -93,20 +93,20 @@ Layer 3 covers all 19 subdirectories plus `Signature.lean` in `GaussianModel/` (
 - [x] [GaussianModel: Arakelov and RationalPoints](layer-3/arakelov-rational-points.md): `Arakelov` (363) and `RationalPoints` (759).
 - [x] [GaussianModel: ArthurParameters](layer-3/arthur-parameters.md): 724 files (103,348 lines) proving Arthur `sl_2`-form and `GenericIwahoriTemperedness`.
 
-## Layer 4 deep dives (0 / 10)
+## Layer 4 deep dives (10 / 10)
 
 Layer 4 covers 15 subdirectories across `AutomorphicForms` (3), `Functoriality` (8), and `ArtinConjecture` (4).
 
-- [ ] `AutomorphicForms/GeneralLinear` core theory (7,533 files, 621,269 lines): `EveryPlace`, `Assembly`, `NumberFields`, and `AllFields`.
-- [ ] `AutomorphicForms/GeneralLinear` four equivalence bridges: `BridgeRamanujan`, `BridgeTransfers`, `BridgeGalois`, and `BridgeLanglandsGroup`.
-- [ ] `AutomorphicForms/UnramifiedPlaces` (236 files, 35,875 lines): Temperedness off level, Kuznetsov rigidity, and potential automorphy.
-- [ ] `AutomorphicForms/EigenvalueOneQuarter` (70 files, 9,609 lines): `Quarter.EigenvaluesAreAlgebraic` and invariant-height product models.
-- [ ] `Functoriality/SmallRank` (5,389 files, 2,382,538 lines): Totally real and CM functoriality, `GL_2` bounds, and supercuspidal local Langlands.
-- [ ] `Functoriality/Icosahedral` (32), `TensorProducts` (126), and `AdmissibleClasses` (64): `A₅` strong Artin, tensor rigidity, and cyclic base change.
-- [ ] `Functoriality/Statements` (681), `ClassesOfFields` (7), `AllFields` (14), and `Bridges` (5): Full `TransfersOverAllFields.End` assembly.
-- [ ] `ArtinConjecture/GaloisFields` (11,867 files, 1,148,628 lines): `ArtinAll`, `DedekindAll`, and Galois-field strong Artin reductions.
-- [ ] `ArtinConjecture/SolubleLayers` (4,150 files, 554,262 lines): Prime-degree cyclic base-change ascent and temperedness descent.
-- [ ] `ArtinConjecture/AllFields` (4,579) and `AllFieldsProofs` (4,070): Katz measures, sheet congruences, and unconditional strong Artin over every field.
+- [x] [AutomorphicForms: GeneralLinear Core Theory](layer-4/automorphic-general-linear-core.md): `EveryPlace`, `Assembly`, `NumberFields`, and `AllFields` (7,533 files, 621,269 lines).
+- [x] [AutomorphicForms: GeneralLinear Four Equivalence Bridges](layer-4/automorphic-general-linear-bridges.md): `BridgeRamanujan`, `BridgeTransfers`, `BridgeGalois`, and `BridgeLanglandsGroup` (46 files).
+- [x] [AutomorphicForms: UnramifiedPlaces](layer-4/automorphic-unramified-places.md): Temperedness off level, Kuznetsov rigidity, and potential automorphy (236 files, 35,875 lines).
+- [x] [AutomorphicForms: EigenvalueOneQuarter](layer-4/automorphic-eigenvalue-one-quarter.md): `Quarter.EigenvaluesAreAlgebraic` and invariant-height product models (70 files, 9,609 lines).
+- [x] [Functoriality: SmallRank](layer-4/functoriality-small-rank.md): Totally real and CM functoriality, `GL_2` bounds, and supercuspidal local Langlands (5,389 files, 2,382,538 lines).
+- [x] [Functoriality: Icosahedral, TensorProducts, and AdmissibleClasses](layer-4/functoriality-icosahedral-tensors.md): `A₅` strong Artin, tensor rigidity, and cyclic base change (222 files, 32,211 lines).
+- [x] [Functoriality: Statements, ClassesOfFields, AllFields, and Bridges](layer-4/functoriality-all-fields.md): Full `TransfersOverAllFields.End` assembly (707 files, 133,733 lines).
+- [x] [ArtinConjecture: GaloisFields](layer-4/artin-galois-fields.md): `ArtinAll`, `DedekindAll`, and Galois-field strong Artin reductions (11,867 files, 1,148,628 lines).
+- [x] [ArtinConjecture: SolubleLayers](layer-4/artin-soluble-layers.md): Prime-degree cyclic base-change ascent and temperedness descent (4,150 files, 554,262 lines).
+- [x] [ArtinConjecture: AllFields and AllFieldsProofs](layer-4/artin-all-fields.md): Katz measures, sheet congruences, and unconditional strong Artin over every field (8,649 files, 1,091,556 lines).
 
 ## Layer 5 deep dives (0 / 6)
 
