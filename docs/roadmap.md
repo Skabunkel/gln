@@ -15,14 +15,14 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | Layer | Packages | Subdirectories | Deep-dive tasks | Completed |
 | :--- | :--- | ---: | ---: | ---: |
 | Overview | Core docs (`docs/`) | 0 | 10 overview pages | 10 / 10 |
-| Layer 1 | `ForMathlib`, `AlgebraicGeometry`, `PadicHodgeTheory` | 58 | 11 | 0 / 11 |
+| Layer 1 | `ForMathlib`, `AlgebraicGeometry`, `PadicHodgeTheory` | 58 | 11 | 11 / 11 |
 | Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 0 / 15 |
 | Layer 3 | `GaussianModel` | 19 | 15 | 0 / 15 |
 | Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 0 / 10 |
 | Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 0 / 6 |
 | Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
 | Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 10 / 83 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 21 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -37,21 +37,21 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 - [x] [Theorems, Audit, and Build Steps](theorems-and-verification.md): All 29 `Results.*` theorems, static audit, and build steps.
 - [x] [Glossary](glossary.md): Plain-English terms across all seven layers.
 
-## Layer 1 deep dives (0 / 11)
+## Layer 1 deep dives (11 / 11)
 
 Layer 1 covers 58 subdirectories across `ForMathlib` (52 subdirs + 11 root files), `AlgebraicGeometry` (4 subdirs), and `PadicHodgeTheory` (2 subdirs).
 
-- [ ] `ForMathlib` lattice, cone, and tensor foundations: `ValuedLattice` (14), `CatZeroCone` (10), `AsymptoticSpectrum` (5), `Convex` (2), `Lattices` (1), `Hermitian` (1).
-- [ ] `ForMathlib` Witt jets, circuits, and combinatorics: `WittJet` (12), `WittVector` (2), `Circuit` (12), `Combinatorics` (15), `Elimination` (31), `Computability` (3), `Entropy` (4), `Growth` (4).
-- [ ] `ForMathlib` L-functions, heights, and number theory: `NumberTheory` (194), `NumberField` (37), `Modular` (26), `LFunction` (17), `Height` (8), `Valuation` (33), and five smaller arithmetic folders.
-- [ ] `ForMathlib` algebra, analysis, and auxiliary tools: remaining 25 subdirectories (`Analysis`, `LinearAlgebra`, `Algebra`, `Polynomial`, `Lie`, `CommutativeAlgebra`, `Complex`, `Field`, `Probability`, `Operators`, `Compatibility`, `Compatibility02`, and smaller utility folders) plus 11 root files.
-- [ ] `AlgebraicGeometry/BlowUps` (9 files) and `AlgebraicGeometry/Flattening` (58 files): Blow-ups, Raynaud-Gruson flattening, Chow's lemma, and Nagata compactification.
-- [ ] `AlgebraicGeometry/Resolution` (498 files, 150,140 lines): Hironaka resolution of singularities in characteristic zero via Kollár principalization.
-- [ ] `AlgebraicGeometry/CurvesAndAbelianSchemes` schemes and curves: `Schemes` (711), `Curves` (180), `EllipticCurves` (127), and `ModuliSpaces` (27).
-- [ ] `AlgebraicGeometry/CurvesAndAbelianSchemes` abelian schemes and Néron models: `AbelianVarieties` (405), `Definitions` (348), and `Proofs` (169).
-- [ ] `PadicHodgeTheory/PeriodRings` (52 files, 15,312 lines): `Ainf`, `BdR`, `Bcris`, `Bst`, tilting, Dieudonné-Manin, Ax-Sen-Tate, and `p`-adic monodromy.
-- [ ] `PadicHodgeTheory/DeRham` local theory: `LocalIdentity`, `LocalToGlobal`, `RobbaRings`, `SenTheory`, `TateSen`, `Tilt`, `Cyclotomic`.
-- [ ] `PadicHodgeTheory/DeRham` global comparison (108 files total in `DeRham`): `GlobalDeRham.arithmeticRepresentationsAreDeRham`.
+- [x] [ForMathlib: Lattices, Cones, and Tensors](layer-1/formathlib-lattices-cones-tensors.md): `ValuedLattice` (14), `CatZeroCone` (10), `AsymptoticSpectrum` (5), `Convex` (2), `Lattices` (1), `Hermitian` (1).
+- [x] [ForMathlib: Witt Jets, Circuits, and Combinatorics](layer-1/formathlib-witt-jets-circuits-combinatorics.md): `WittJet` (12), `WittVector` (2), `Circuit` (12), `Combinatorics` (15), `Elimination` (31), `Computability` (3), `Entropy` (4), `Growth` (4).
+- [x] [ForMathlib: L-Functions, Heights, and Number Theory](layer-1/formathlib-lfunctions-heights-number-theory.md): `NumberTheory` (194), `NumberField` (37), `Modular` (26), `LFunction` (17), `Height` (8), `Valuation` (33), and five smaller arithmetic folders.
+- [x] [ForMathlib: Algebra, Analysis, and Auxiliary Tools](layer-1/formathlib-algebra-analysis-auxiliary.md): remaining 27 subdirectories (`Analysis`, `LinearAlgebra`, `Algebra`, `Polynomial`, `Lie`, `CommutativeAlgebra`, `Complex`, `Field`, `Probability`, `Operators`, `Compatibility`, `Compatibility02`, and 15 utility folders) plus 11 root files.
+- [x] [AlgebraicGeometry: BlowUps and Flattening](layer-1/algebraic-geometry-blowups-flattening.md): `BlowUps` (9) and `Flattening` (58) covering blow-ups, Raynaud-Gruson flattening, Chow's lemma, and Nagata compactification.
+- [x] [AlgebraicGeometry: Hironaka Resolution of Singularities](layer-1/algebraic-geometry-resolution.md): `Resolution` (498 files, 150,140 lines) via Kollár principalization.
+- [x] [AlgebraicGeometry: Schemes, Curves, Elliptic Curves, and Moduli](layer-1/algebraic-geometry-schemes-curves.md): `Schemes` (711), `Curves` (180), `EllipticCurves` (127), and `ModuliSpaces` (27).
+- [x] [AlgebraicGeometry: Abelian Schemes and Néron Models](layer-1/algebraic-geometry-abelian-schemes.md): `AbelianVarieties` (405), `Definitions` (348), and `Proofs` (169).
+- [x] [PadicHodgeTheory: Fontaine Period Rings](layer-1/padic-hodge-period-rings.md): `PeriodRings` (52 files, 15,312 lines) covering `Ainf`, `BdR`, `Bcris`, `Bst`, tilting, Dieudonné-Manin, Ax-Sen-Tate, and `p`-adic monodromy.
+- [x] [PadicHodgeTheory: DeRham Local Theory](layer-1/padic-hodge-derham-local.md): 10 local subdirectories (82 files) covering `Cyclotomic`, `Tilt`, `RobbaRings`, `Invariants`, `TateSen`, `LocallyAnalytic`, `SenTheory`, `PeriodRings`, `LocalIdentity`, and `LocalToGlobal`.
+- [x] [PadicHodgeTheory: DeRham Global Comparison](layer-1/padic-hodge-derham-global.md): `DeRham/Global` (26 files) proving `GlobalDeRham.arithmeticRepresentationsAreDeRham`.
 
 ## Layer 2 deep dives (0 / 15)
 

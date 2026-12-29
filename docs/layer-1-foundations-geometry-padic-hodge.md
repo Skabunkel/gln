@@ -71,3 +71,19 @@ A valued lattice (`ValuedLattice`) is a lattice equipped with a real valuation t
 `ForMathlib/` feeds almost every package above it, especially `AnabelianGeometry` (1,110 imports), `ArtinConjecture` (1,020 imports), `Functoriality` (418 imports), `Reciprocity` (357 imports), and `GaussianModel` (306 imports). `AlgebraicGeometry/CurvesAndAbelianSchemes/` feeds `Functoriality` (592 imports), `Motives` (240 imports), `Results` (126 imports), `Reciprocity` (52 imports), `AnabelianGeometry` (51 imports), and `ArtinConjecture` (28 imports). `PadicHodgeTheory/` feeds `Reciprocity` (35 imports) and `Results` (6 imports).
 
 By contrast, Layer 2 imports almost nothing from Layer 1 and builds its own standalone arithmetic geometry engine. Continue to [Layer 2: Diophantine Geometry, Abelian Varieties, and Zilber-Pink](layer-2-diophantine-abc-abelian-zilber-pink.md).
+
+## Deep-dive pages for Layer 1
+
+Eleven focused pages in `docs/layer-1/` unpack every subdirectory of Layer 1 with exact Lean definitions, proof flows, and downstream consumers:
+
+- [ForMathlib: Lattices, Cones, and Tensors](layer-1/formathlib-lattices-cones-tensors.md)
+- [ForMathlib: Witt Jets, Circuits, and Combinatorics](layer-1/formathlib-witt-jets-circuits-combinatorics.md)
+- [ForMathlib: L-Functions, Heights, and Number Theory](layer-1/formathlib-lfunctions-heights-number-theory.md)
+- [ForMathlib: Algebra, Analysis, and Auxiliary Tools](layer-1/formathlib-algebra-analysis-auxiliary.md)
+- [AlgebraicGeometry: BlowUps and Flattening](layer-1/algebraic-geometry-blowups-flattening.md)
+- [AlgebraicGeometry: Hironaka Resolution of Singularities](layer-1/algebraic-geometry-resolution.md)
+- [AlgebraicGeometry: Schemes, Curves, Elliptic Curves, and Moduli](layer-1/algebraic-geometry-schemes-curves.md)
+- [AlgebraicGeometry: Abelian Schemes and Néron Models](layer-1/algebraic-geometry-abelian-schemes.md)
+- [PadicHodgeTheory: Fontaine Period Rings](layer-1/padic-hodge-period-rings.md)
+- [PadicHodgeTheory: DeRham Local Theory](layer-1/padic-hodge-derham-local.md)
+- [PadicHodgeTheory: DeRham Global Comparison](layer-1/padic-hodge-derham-global.md)
