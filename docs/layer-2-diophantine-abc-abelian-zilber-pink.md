@@ -76,3 +76,23 @@ In `gln`, these three topics form one coupled cluster. `AbcConjecture/` builds u
 Layer 2 is an independent arithmetic pillar that feeds directly into Layers 5 and 6. `AnabelianGeometry/` imports `AbelianVarieties` (160 edges, mainly `PadicPeriodBound`, `MumfordTate`, and `UniformBounds`), `AbcConjecture/NumberFields/Torelli/` (19 edges), and `ZilberPink/Siegel/` (13 edges) to prove pro-`p` anabelian reciprocity and Teichmüller form decompositions. `Motives/AbelianVarieties/` imports `ZilberPink/Siegel/`, `AbelianVarieties/EffectiveTheta/`, and `AbcConjecture/NumberFields/Vojta/`. `Reciprocity/FontaineMazur/` imports `AbelianVarieties/EllipticCurves/` and `AbcConjecture/SerreUniformity/`.
 
 Next, Layer 3 introduces the continuous linear algebra engine that drives the Riemann hypothesis and global Langlands correspondence. Continue to [Layer 3: The Gaussian Model](layer-3-gaussian-model.md).
+
+## Deep-dive pages for Layer 2
+
+Fifteen focused pages in `docs/layer-2/` unpack every subdirectory of Layer 2 with exact Lean definitions, proof status, proof flows, and downstream consumers:
+
+- [AbcConjecture: Foundations and Preliminaries](layer-2/abc-foundations.md)
+- [AbcConjecture: Number Fields, Uniform abc, and Vojta](layer-2/abc-number-fields.md)
+- [AbcConjecture: Serre Uniformity](layer-2/abc-serre-uniformity.md)
+- [AbelianVarieties: Effective Theta Heights and Reduction](layer-2/abelian-theta-heights.md)
+- [AbelianVarieties: Elliptic Curves, Tate's Algorithm, and Conductors](layer-2/abelian-elliptic-curves.md)
+- [AbelianVarieties: Isogeny Estimates](layer-2/abelian-isogeny-estimate.md)
+- [AbelianVarieties: Mumford-Tate and Theta Models](layer-2/abelian-mumford-tate.md)
+- [AbelianVarieties: p-adic Period Bounds](layer-2/abelian-padic-period-bound.md)
+- [AbelianVarieties: Uniform Bounds and Relative André-Pink-Zannier](layer-2/abelian-uniform-bounds.md)
+- [ZilberPink: Khovanskii Bounds and Tori](layer-2/zilber-pink-khovanskii-tori.md)
+- [ZilberPink: Modular Ax-Schanuel and Effective Bounds](layer-2/zilber-pink-modular.md)
+- [ZilberPink: Modular Curves and Effective Khovanskii Chains](layer-2/zilber-pink-modular-curves.md)
+- [ZilberPink: Qualitative Siegel Zilber-Pink and Mumford-Tate Complexity](layer-2/zilber-pink-siegel.md)
+- [ZilberPink: Effective and Uniform Siegel Zilber-Pink](layer-2/zilber-pink-siegel-effective.md)
+- [ZilberPink: General Shimura Varieties and Universal Families](layer-2/zilber-pink-shimura-universal.md)

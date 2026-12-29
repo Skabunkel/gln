@@ -16,13 +16,13 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | :--- | :--- | ---: | ---: | ---: |
 | Overview | Core docs (`docs/`) | 0 | 10 overview pages | 10 / 10 |
 | Layer 1 | `ForMathlib`, `AlgebraicGeometry`, `PadicHodgeTheory` | 58 | 11 | 11 / 11 |
-| Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 0 / 15 |
+| Layer 2 | `AbcConjecture`, `AbelianVarieties`, `ZilberPink` | 29 | 15 | 15 / 15 |
 | Layer 3 | `GaussianModel` | 19 | 15 | 0 / 15 |
 | Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 0 / 10 |
 | Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 0 / 6 |
 | Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
 | Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 21 / 83 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 36 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -53,25 +53,25 @@ Layer 1 covers 58 subdirectories across `ForMathlib` (52 subdirs + 11 root files
 - [x] [PadicHodgeTheory: DeRham Local Theory](layer-1/padic-hodge-derham-local.md): 10 local subdirectories (82 files) covering `Cyclotomic`, `Tilt`, `RobbaRings`, `Invariants`, `TateSen`, `LocallyAnalytic`, `SenTheory`, `PeriodRings`, `LocalIdentity`, and `LocalToGlobal`.
 - [x] [PadicHodgeTheory: DeRham Global Comparison](layer-1/padic-hodge-derham-global.md): `DeRham/Global` (26 files) proving `GlobalDeRham.arithmeticRepresentationsAreDeRham`.
 
-## Layer 2 deep dives (0 / 15)
+## Layer 2 deep dives (15 / 15)
 
 Layer 2 covers 29 subdirectories across `AbcConjecture` (4), `AbelianVarieties` (9), and `ZilberPink` (16).
 
-- [ ] `AbcConjecture/Foundations` and `Preliminaries` (2,101 files, 269,555 lines): `DiagonalArgument`, `HadamardValuedLattices`, `JetTheory`, `WittJets`, `HarderNarasimhan`, `Tiling`, `Spectral`.
-- [ ] `AbcConjecture/NumberFields` (3,080 files, 419,246 lines): `AbcNumberFields.uniform`, `uniformTower`, `abcQTower`, `ThetaHeights`, `Torelli`, and Vojta inequalities.
-- [ ] `AbcConjecture/SerreUniformity` (2 files, 203 lines): `StrongUniformity` and `SerreUniformityQuestion.statement`.
-- [ ] `AbelianVarieties/EffectiveTheta` (92), `ThetaFunctions` (240), `ThetaHeight` (9), and `ThetaSpan` (8): Effective theta heights, equations, and reduction.
-- [ ] `AbelianVarieties/EllipticCurves` (27 files, 5,255 lines): Vélu isogenies, Tate's algorithm, Kodaira types, Tamagawa numbers, and conductors.
-- [ ] `AbelianVarieties/IsogenyEstimate` (197 files, 48,704 lines): Explicit Masser-Wüstholz isogeny bounds and cyclic-subgroup bounds from `abc`.
-- [ ] `AbelianVarieties/MumfordTate` (637 files, 124,080 lines): `TateForms` and `ThetaModels` for complex tori and abelian varieties.
-- [ ] `AbelianVarieties/PadicPeriodBound` (1,132 files, 152,683 lines): `HeightLimitLattices`, `SiegelFamilies`, `JetModuleSystems`, and `TranscendenceDegreeOne`.
-- [ ] `AbelianVarieties/UniformBounds` (128 files, 11,393 lines): Coleman conjecture, Mumford-Tate, uniform Galois images, and relative André-Pink-Zannier.
-- [ ] `ZilberPink/Khovanskii` (15) and `ZilberPink/Tori`, `EllipticPowers`, `ModularTori`, `AbelianType` (16): Pfaffian bounds, Habegger-Pila counting, and tori.
-- [ ] `ZilberPink/Modular` (63) and `ModularEffective` (36): Ax-Schanuel for `j`, André-Oort, and effective modular bounds.
-- [ ] `ZilberPink/ModularCurves` (128) and `ModularCurvesEffective` (38): Qualitative and effective Zilber-Pink for modular curves.
-- [ ] `ZilberPink/Siegel` (378) and `MumfordTateComplexity` (51): Qualitative Zilber-Pink in `A_g` and Mumford-Tate complexity.
-- [ ] `ZilberPink/SiegelEffective` (149 files, 22,831 lines): Effective power-tower Zilber-Pink bounds in `A_g`.
-- [ ] `ZilberPink/Shimura` (35), `ShimuraEffective` (14), `UniversalFamily` (14), and `UniversalFamilyEffective` (2): General and mixed Shimura varieties.
+- [x] [AbcConjecture: Foundations and Preliminaries](layer-2/abc-foundations.md): `Foundations` and `Preliminaries` (2,101 files, 269,555 lines) covering `DiagonalArgument`, `HadamardValuedLattices`, `JetTheory`, `WittJets`, `HarderNarasimhan`, `Tiling`, and `Spectral`.
+- [x] [AbcConjecture: Number Fields, Uniform abc, and Vojta](layer-2/abc-number-fields.md): `NumberFields` (3,080 files, 419,246 lines) covering `AbcNumberFields.uniform`, `uniformTower`, `abcQTower`, `ThetaHeights`, `Torelli`, and Vojta inequalities.
+- [x] [AbcConjecture: Serre Uniformity](layer-2/abc-serre-uniformity.md): `SerreUniformity` (2 files, 203 lines) proving `StrongUniformity` and `SerreUniformityQuestion.statement`.
+- [x] [AbelianVarieties: Effective Theta Heights and Reduction](layer-2/abelian-theta-heights.md): `EffectiveTheta` (92), `ThetaFunctions` (240), `ThetaHeight` (9), and `ThetaSpan` (8).
+- [x] [AbelianVarieties: Elliptic Curves, Tate's Algorithm, and Conductors](layer-2/abelian-elliptic-curves.md): `EllipticCurves` (27 files, 5,255 lines) covering Vélu isogenies, Tate's algorithm, Kodaira indices, and tame conductors.
+- [x] [AbelianVarieties: Isogeny Estimates](layer-2/abelian-isogeny-estimate.md): `IsogenyEstimate` (197 files, 48,704 lines) proving unconditional Masser-Wüstholz and conditional `abc` cyclic-isogeny bounds.
+- [x] [AbelianVarieties: Mumford-Tate and Theta Models](layer-2/abelian-mumford-tate.md): `MumfordTate` (637 files, 124,080 lines) covering `TateForms` and `ThetaModels`.
+- [x] [AbelianVarieties: p-adic Period Bounds](layer-2/abelian-padic-period-bound.md): `PadicPeriodBound` (1,132 files, 152,683 lines) proving `HeightLimitLattices.{core,coreGen}`, `TranscendenceDegreeOne`, and `SiegelFamilies`.
+- [x] [AbelianVarieties: Uniform Bounds and Relative André-Pink-Zannier](layer-2/abelian-uniform-bounds.md): `UniformBounds` (128 files, 11,393 lines) proving Coleman, Mumford-Tate, uniform Galois images, and relative André-Pink-Zannier.
+- [x] [ZilberPink: Khovanskii Bounds and Tori](layer-2/zilber-pink-khovanskii-tori.md): `Khovanskii` (15), `Tori` (5), `EllipticPowers` (4), `ModularTori` (5), and `AbelianType` (2).
+- [x] [ZilberPink: Modular Ax-Schanuel and Effective Bounds](layer-2/zilber-pink-modular.md): `Modular` (63) and `ModularEffective` (36).
+- [x] [ZilberPink: Modular Curves and Effective Khovanskii Chains](layer-2/zilber-pink-modular-curves.md): `ModularCurves` (128) and `ModularCurvesEffective` (38).
+- [x] [ZilberPink: Qualitative Siegel Zilber-Pink and Mumford-Tate Complexity](layer-2/zilber-pink-siegel.md): `Siegel` (378) and `MumfordTateComplexity` (51).
+- [x] [ZilberPink: Effective and Uniform Siegel Zilber-Pink](layer-2/zilber-pink-siegel-effective.md): `SiegelEffective` (149 files, 22,831 lines) proving `effective` and `effectiveU`.
+- [x] [ZilberPink: General Shimura Varieties and Universal Families](layer-2/zilber-pink-shimura-universal.md): `Shimura` (35), `ShimuraEffective` (14), `UniversalFamily` (14), and `UniversalFamilyEffective` (2).
 
 ## Layer 3 deep dives (0 / 15)
 
