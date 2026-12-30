@@ -21,8 +21,8 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 10 / 10 |
 | Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 6 / 6 |
 | Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 13 / 13 |
-| Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 80 / 83 |
+| Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 3 / 3 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 83 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -137,10 +137,10 @@ Layer 6 covers 38 subdirectories across `PCurvature` (24 subdirs + 4 root files)
 - [x] [AnabelianGeometry: TeichmullerForms](layer-6/anabelian-teichmuller-forms.md): Spectral decomposition, hyperbolic curve L-group, and Ihara isomorphism (739 files, 123,211 lines).
 - [x] [AnabelianGeometry: CoveringTowers](layer-6/anabelian-covering-towers.md): Metabelian lifting, form towers, and exact asymmetric curve matching (513 files, 72,780 lines).
 
-## Layer 7 deep dives (0 / 3)
+## Layer 7 deep dives (3 / 3)
 
 Layer 7 covers 3 subdirectories plus 4 root files in `Results/`, alongside `Challenge.lean` and `comparator.json`.
 
-- [ ] `Results/Clauses` (966 files, 113,005 lines) and `Results/Fronts` (2 files): Clause definitions (`Statement`, `Shtuka`, `Lefschetz`) and dictionary comparisons.
-- [ ] `Results/AllFields` (770 files, 81,058 lines): Uniform number-field extensions across all 53 subtopics (`AbelianVarieties`, `Lifts`, `SatoTate`, `SplitGroups`, and others).
-- [ ] `Challenge.lean` definition audit (37,779 lines) and `comparator.json` (3,858 entries): Line-by-line review of custom predicates against standard mathematical statements.
+- [x] [Results: Clauses and Fronts](layer-7/results-clauses-and-fronts.md): Clause definitions (`Statement`, `Shtuka`, `Lefschetz`), dictionary comparisons, and front-end bundles (968 files, 113,069 lines).
+- [x] [Results: AllFields](layer-7/results-all-fields.md): Uniform number-field extensions across all 52 subtopics (770 files, 81,058 lines).
+- [x] [Challenge.lean and comparator.json Definition Audit](layer-7/challenge-definition-audit.md): Line-by-line review of `Challenge.lean` (37,779 lines) and `comparator.json` (3,858 entries).

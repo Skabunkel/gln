@@ -65,3 +65,11 @@ The 3,829 auxiliary entries exist because Lean structures and definitions embed 
 `lakefile.toml` (1,273 lines) splits the 129,496 files into dozens of named `[[lean_lib]]` targets so Lake can assign custom `leanOptions` such as `autoImplicit = false`, `maxHeartbeats = 4000000`, and `weakLeanArgs = ["--tstack=400000"]`. The `defaultTargets` line lists eight top-level targets: `Top` through `Top8`.
 
 `Top5`, `Top6`, `Top7`, and `Top8` build `Results.Main`, `Results.Definitions`, `Results.Beyond`, and `Results.All`. The other four default targets (`Top` through `Top4`) build leaf modules in `AbcConjecture` (`JetTheory` and `WittJets`) and `GaussianModel` (`FormsAsCovers`). For the full theorem table, source-level audit, and build steps, continue to [Theorems, Audit, and Build Steps](theorems-and-verification.md).
+
+## Deep-dive pages for Layer 7
+
+Three deep-dive pages under `docs/layer-7/` document every component of Layer 7:
+
+- [Results: Clauses and Fronts](layer-7/results-clauses-and-fronts.md)
+- [Results: AllFields](layer-7/results-all-fields.md)
+- [Challenge.lean and comparator.json Definition Audit](layer-7/challenge-definition-audit.md)
