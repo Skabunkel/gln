@@ -20,9 +20,9 @@ The 171 subdirectories vary from 1-file statement modules to 16,885-file engines
 | Layer 3 | `GaussianModel` | 19 | 15 | 15 / 15 |
 | Layer 4 | `AutomorphicForms`, `Functoriality`, `ArtinConjecture` | 15 | 10 | 10 / 10 |
 | Layer 5 | `Reciprocity`, `Motives` | 9 | 6 | 6 / 6 |
-| Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 0 / 13 |
+| Layer 6 | `PCurvature`, `AnabelianGeometry` | 38 | 13 | 13 / 13 |
 | Layer 7 | `Results`, `Challenge.lean`, `comparator.json` | 3 | 3 | 0 / 3 |
-| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 67 / 83 |
+| Total | 15 packages | 171 | 73 deep-dive + 10 overview | 80 / 83 |
 
 ## Completed overview pages (10 / 10)
 
@@ -119,23 +119,23 @@ Layer 5 covers 9 subdirectories across `Reciprocity` (4) and `Motives` (5).
 - [x] [Motives: WeilConjectures, SquareRootCancellation, Weights, and Shtukas](layer-5/motives-weil-weights-shtukas.md): Weil conjectures, trace cancellation, and rank-2 shtuka statements (48 files, 6,513 lines).
 - [x] [Motives: AbelianVarieties](layer-5/motives-abelian-varieties.md): `AbelianMotives.shtukas`, `abelian_main_theorem_ell_two`, and weights 0 and 1 classification (1,187 files, 169,358 lines).
 
-## Layer 6 deep dives (0 / 13)
+## Layer 6 deep dives (13 / 13)
 
 Layer 6 covers 38 subdirectories across `PCurvature` (24 subdirs + 4 root files) and `AnabelianGeometry` (14 subdirs).
 
-- [ ] `PCurvature` statements and scheme-theoretic forms: `Statement`, `Defs.lean`, `EquivalentForms`, `GrothendieckKatz`, `DifferentialEquations`, `TameSystems`, `RiemannHilbert`, `KatzTheorems`.
-- [ ] `PCurvature` Gaussian hull, monodromy, and Frobenius engine: `Hull` (144), `Units` (69), `ZeroEstimate` (67), `Frobenius` (63), `ConjugateConnections` (46), `Monodromy` (38), `TraceFormula` (33), and nine helper folders.
-- [ ] `AnabelianGeometry/Foundations` (16,885 files, 1,332,102 lines): Function-field Langlands, function-field reconstruction, and local curve models.
-- [ ] `AnabelianGeometry/RiemannExistence` (88), `TameKummerData` (32), `HilbertianFields` (122), and `PadicSection` (233): Core algebraic and `p`-adic pillars.
-- [ ] `AnabelianGeometry/GrothendieckTeichmuller` (669 files, 66,413 lines): Profinite markings and `Gal(ℚ̄/ℚ) ≃ GT_hat`.
-- [ ] `AnabelianGeometry/AbsoluteGrothendieckConjecture` (11,189 files, 1,194,453 lines): Local surface-group, nodal, and complete-curve theorems.
-- [ ] `AnabelianGeometry/ProPGrothendieckConjecture` (7,438 files, 779,320 lines): Mochizuki's pro-`p` Hom conjecture over sub-`p`-adic fields.
-- [ ] `AnabelianGeometry/AtEveryPrime` (3,274 files, 363,237 lines): Prime-uniform anabelian extensions.
-- [ ] `AnabelianGeometry/SectionConjecture` (145 files, 20,878 lines): Proper, open, and birational section conjectures.
-- [ ] `AnabelianGeometry/ReciprocityLaw` (568 files, 73,555 lines): Five-way curve equivalence, entireness criterion, `K₁` L-objects, and local law.
-- [ ] `AnabelianGeometry/ProPReciprocityLaw` (952 files, 116,248 lines): Pro-`p` reciprocity with cusps and at every prime including `p = 2`.
-- [ ] `AnabelianGeometry/TeichmullerForms` (739 files, 123,211 lines): Spectral decomposition, hyperbolic curve L-group, and Ihara isomorphism.
-- [ ] `AnabelianGeometry/CoveringTowers` (513 files, 72,780 lines): Metabelian lifting, form towers, and exact asymmetric curve matching.
+- [x] [PCurvature: Statements and Scheme-Theoretic Forms](layer-6/p-curvature-statements.md): `Statement`, `Defs.lean`, `EquivalentForms`, `GrothendieckKatz`, `DifferentialEquations`, `TameSystems`, `RiemannHilbert`, `KatzTheorems` (109 files).
+- [x] [PCurvature: Gaussian Hull, Monodromy, and Frobenius Engine](layer-6/p-curvature-engine.md): `Hull`, `Units`, `ZeroEstimate`, `Frobenius`, `ConjugateConnections`, `Monodromy`, `TraceFormula`, and 10 helpers (550 files).
+- [x] [AnabelianGeometry: Foundations](layer-6/anabelian-foundations.md): Function-field Langlands, function-field reconstruction, and local curve models (16,885 files, 1,332,102 lines).
+- [x] [AnabelianGeometry: Core Algebraic and p-adic Pillars](layer-6/anabelian-pillars.md): `RiemannExistence` (88), `TameKummerData` (32), `HilbertianFields` (122), and `PadicSection` (233).
+- [x] [AnabelianGeometry: GrothendieckTeichmuller](layer-6/anabelian-grothendieck-teichmuller.md): Profinite markings and `Gal(ℚ̄/ℚ) ≃ GT_hat` (669 files, 66,413 lines).
+- [x] [AnabelianGeometry: AbsoluteGrothendieckConjecture](layer-6/anabelian-absolute-grothendieck.md): Local surface-group, nodal, and complete-curve theorems (11,189 files, 1,194,453 lines).
+- [x] [AnabelianGeometry: ProPGrothendieckConjecture](layer-6/anabelian-pro-p-grothendieck.md): Mochizuki's pro-`p` Hom conjecture over sub-`p`-adic fields (7,438 files, 779,320 lines).
+- [x] [AnabelianGeometry: AtEveryPrime](layer-6/anabelian-at-every-prime.md): Prime-uniform anabelian extensions (3,274 files, 363,237 lines).
+- [x] [AnabelianGeometry: SectionConjecture](layer-6/anabelian-section-conjecture.md): Proper, open, and birational section conjectures (145 files, 20,878 lines).
+- [x] [AnabelianGeometry: ReciprocityLaw](layer-6/anabelian-reciprocity-law.md): Five-way curve equivalence, entireness criterion, `K₁` L-objects, and local law (568 files, 73,555 lines).
+- [x] [AnabelianGeometry: ProPReciprocityLaw](layer-6/anabelian-pro-p-reciprocity-law.md): Pro-`p` reciprocity with cusps and at every prime including `p = 2` (952 files, 116,248 lines).
+- [x] [AnabelianGeometry: TeichmullerForms](layer-6/anabelian-teichmuller-forms.md): Spectral decomposition, hyperbolic curve L-group, and Ihara isomorphism (739 files, 123,211 lines).
+- [x] [AnabelianGeometry: CoveringTowers](layer-6/anabelian-covering-towers.md): Metabelian lifting, form towers, and exact asymmetric curve matching (513 files, 72,780 lines).
 
 ## Layer 7 deep dives (0 / 3)
 

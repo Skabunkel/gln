@@ -71,3 +71,21 @@ Four upper subpackages of `AnabelianGeometry/` develop anabelian analogues of La
 ## How Layer 7 uses Layer 6
 
 Outside `AnabelianGeometry/` and `PCurvature/`, only `Results/Main.lean` and `Results/Definitions.lean` import Layer 6. `Results/Main.lean` exports the full output of `PCurvature/` as `Results.p_curvature_theorem` and the full output of `AnabelianGeometry/` as `Results.section_conjecture_theorem`. Continue to [Layer 7: Capstone Results and Comparator Challenge](layer-7-results-and-challenge.md).
+
+## Deep-dive pages for Layer 6
+
+Thirteen deep-dive pages under `docs/layer-6/` document every subpackage in Layer 6:
+
+- [PCurvature: Statements and Scheme-Theoretic Forms](layer-6/p-curvature-statements.md)
+- [PCurvature: Gaussian Hull, Monodromy, and Frobenius Engine](layer-6/p-curvature-engine.md)
+- [AnabelianGeometry: Foundations](layer-6/anabelian-foundations.md)
+- [AnabelianGeometry: Core Algebraic and p-adic Pillars](layer-6/anabelian-pillars.md)
+- [AnabelianGeometry: GrothendieckTeichmuller](layer-6/anabelian-grothendieck-teichmuller.md)
+- [AnabelianGeometry: AbsoluteGrothendieckConjecture](layer-6/anabelian-absolute-grothendieck.md)
+- [AnabelianGeometry: ProPGrothendieckConjecture](layer-6/anabelian-pro-p-grothendieck.md)
+- [AnabelianGeometry: AtEveryPrime](layer-6/anabelian-at-every-prime.md)
+- [AnabelianGeometry: SectionConjecture](layer-6/anabelian-section-conjecture.md)
+- [AnabelianGeometry: ReciprocityLaw](layer-6/anabelian-reciprocity-law.md)
+- [AnabelianGeometry: ProPReciprocityLaw](layer-6/anabelian-pro-p-reciprocity-law.md)
+- [AnabelianGeometry: TeichmullerForms](layer-6/anabelian-teichmuller-forms.md)
+- [AnabelianGeometry: CoveringTowers](layer-6/anabelian-covering-towers.md)
