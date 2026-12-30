@@ -1,6 +1,6 @@
 # Documentation Roadmap and Task List
 
-This page tracks documentation progress across `gln`. The repository holds 15 top-level packages and 171 subdirectories, with 129,496 Lean files outside `Challenge.lean`. We track the completed overview pages and every remaining sub-area in one checklist.
+This page indexes all documentation across `gln`. The repository holds 15 top-level packages and 171 subdirectories, with 129,496 Lean files outside `Challenge.lean`. Every overview page and every sub-area deep dive is complete and listed in one checklist below.
 
 Navigation links to nearby pages:
 

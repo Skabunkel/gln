@@ -7,7 +7,6 @@ Navigation links to nearby pages:
 - [Start Here](../index.md)
 - [Documentation Roadmap](../roadmap.md)
 - [Layer 7 Overview](../layer-7-results-and-challenge.md)
-- [Previous: AnabelianGeometry CoveringTowers](../layer-6/anabelian-covering-towers.md)
 - [Next: Results AllFields](results-all-fields.md)
 
 ## The plain idea

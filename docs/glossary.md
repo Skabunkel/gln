@@ -5,6 +5,7 @@ This glossary defines the Lean terms and mathematical terms that appear across t
 Navigation links to the rest of the documentation set:
 
 - [Start Here](index.md)
+- [Documentation Roadmap](roadmap.md)
 - [Layer 1: Foundations, Geometry, and p-adic Hodge Theory](layer-1-foundations-geometry-padic-hodge.md)
 - [Layer 2: Diophantine Geometry, Abelian Varieties, and Zilber-Pink](layer-2-diophantine-abc-abelian-zilber-pink.md)
 - [Layer 3: The Gaussian Model](layer-3-gaussian-model.md)
